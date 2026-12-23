@@ -288,4 +288,6 @@ footer.site .shell{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 a.row,a.card,a.pcard,a.comp{display:block;text-decoration:none;color:inherit}
 a.row:hover,a.card:hover,a.pcard:hover,a.comp:hover{text-decoration:none}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+figure.photos{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+figure.photos img{flex:1 1 240px;max-width:100%;height:auto;border-radius:8px}
 form.search{position:relative}
